@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumen Dental | Modern Dentistry in Austin, Texas</title>
+    <meta name="description" content="Discover a modern, patient-first dental experience with preventive, cosmetic and restorative care.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Lumen Dental | Modern Dentistry in Austin, Texas">
+    <meta property="og:description" content="Discover a modern, patient-first dental experience with preventive, cosmetic and restorative care.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lumendental.example">
+    
+    <!-- Twitter/X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Lumen Dental | Modern Dentistry in Austin, Texas">
+    <meta name="twitter:description" content="Discover a modern, patient-first dental experience with preventive, cosmetic and restorative care.">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://lumendental.example">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%23f5f1ed'/><text x='50' y='65' font-size='45' font-weight='bold' text-anchor='middle' fill='%23262220'>L</text></svg>">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar" role="banner">
+        <div class="announcement-container">
+            <span class="announcement-dot"></span>
+            <p class="announcement-text">NEW PATIENTS WELCOME • AUSTIN, TEXAS • <em>DEMONSTRATION WEBSITE</em></p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-text">LUMEN<br>DENTAL</span>
+            </div>
+            
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#technology">Technology</a></li>
+                <li><a href="#team">Our Team</a></li>
+                <li><a href="#faq">FAQs</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <button class="nav-cta" id="nav-cta">BOOK AN APPOINTMENT</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="hero-headline">DENTISTRY,<br>DESIGNED<br>AROUND YOU.</h1>
+            <p class="hero-subheadline">Modern care, thoughtful technology and a calmer approach to your dental experience.</p>
+            <div class="hero-ctas">
+                <button class="btn btn-primary" id="hero-cta">BOOK AN APPOINTMENT</button>
+                <button class="btn btn-secondary" id="services-cta">EXPLORE OUR SERVICES</button>
+            </div>
+            <p class="hero-trust">GENERAL • COSMETIC • PREVENTIVE</p>
+        </div>
+        <div class="hero-image">
+            <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="heroGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#f5f1ed;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#e8dfd6;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                <rect width="600" height="600" fill="url(#heroGradient)"/>
+                <g opacity="0.8">
+                    <rect x="50" y="80" width="500" height="380" rx="8" fill="#ffffff" stroke="#d4ccc4" stroke-width="2"/>
+                    <rect x="60" y="90" width="480" height="30" rx="4" fill="#f0ebe4"/>
+                    <circle cx="510" cy="105" r="6" fill="#7e9d84" opacity="0.7"/>
+                    <circle cx="530" cy="105" r="6" fill="#d4ccc4" opacity="0.7"/>
+                    <circle cx="550" cy="105" r="6" fill="#c9bfb7" opacity="0.7"/>
+                    
+                    <rect x="80" y="140" width="280" height="220" rx="4" fill="#fafaf8" stroke="#e8dfd6" stroke-width="1"/>
+                    <circle cx="220" cy="240" r="45" fill="#7e9d84" opacity="0.3"/>
+                    <circle cx="220" cy="240" r="35" fill="#ffffff"/>
+                    <circle cx="210" cy="230" r="8" fill="#7e9d84" opacity="0.6"/>
+                    
+                    <rect x="380" y="140" width="120" height="220" rx="4" fill="#f5f1ed" stroke="#e8dfd6" stroke-width="1"/>
+                    <rect x="390" y="155" width="100" height="40" rx="3" fill="#7e9d84" opacity="0.15"/>
+                    <rect x="390" y="210" width="100" height="40" rx="3" fill="#7e9d84" opacity="0.15"/>
+                    <rect x="390" y="265" width="100" height="40" rx="3" fill="#7e9d84" opacity="0.15"/>
+                </g>
+                <g opacity="0.4">
+                    <circle cx="150" cy="450" r="60" fill="#7e9d84"/>
+                    <circle cx="450" cy="500" r="45" fill="#7e9d84"/>
+                    <circle cx="100" cy="550" r="35" fill="#7e9d84"/>
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip">
+        <div class="trust-container">
+            <div class="trust-item">
+                <h3>PREVENTIVE CARE</h3>
+                <p>Routine exams and cleanings</p>
+            </div>
+            <div class="trust-item">
+                <h3>COSMETIC DENTISTRY</h3>
+                <p>Aesthetic enhancements</p>
+            </div>
+            <div class="trust-item">
+                <h3>RESTORATIVE CARE</h3>
+                <p>Restoring function and comfort</p>
+            </div>
+            <div class="trust-item">
+                <h3>PATIENT-FIRST EXPERIENCE</h3>
+                <p>Your comfort, our priority</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-label">OUR APPROACH</div>
+        <h2 class="section-headline">DENTISTRY THAT FEELS<br>DIFFERENT.</h2>
+        
+        <div class="about-container">
+            <div class="about-content">
+                <p class="about-intro">We believe great dental care should feel personal, transparent and comfortable. Every visit is designed around clear communication, thoughtful treatment and an experience that puts the patient first.</p>
+                
+                <div class="about-pillars">
+                    <div class="pillar">
+                        <h3>Comfort</h3>
+                        <p>A calm environment designed with your ease in mind from arrival to departure.</p>
+                    </div>
+                    <div class="pillar">
+                        <h3>Clarity</h3>
+                        <p>Clear explanations of your needs, options and next steps—no confusing terminology.</p>
+                    </div>
+                    <div class="pillar">
+                        <h3>Precision</h3>
+                        <p>Modern techniques and technology applied with meticulous attention to detail.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-image">
+                <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="aboutGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#f5f1ed;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#e8ddf5;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="500" height="500" fill="url(#aboutGradient)"/>
+                    <g opacity="0.9">
+                        <rect x="60" y="60" width="380" height="380" rx="12" fill="#ffffff" stroke="#d4ccc4" stroke-width="2"/>
+                        <rect x="80" y="80" width="340" height="140" rx="8" fill="#f5f1ed" stroke="#e8dfd6" stroke-width="1"/>
+                        
+                        <circle cx="140" cy="150" r="25" fill="#7e9d84" opacity="0.4"/>
+                        <circle cx="140" cy="150" r="20" fill="#ffffff"/>
+                        <circle cx="135" cy="145" r="5" fill="#7e9d84" opacity="0.7"/>
+                        
+                        <circle cx="250" cy="150" r="25" fill="#a08d7f" opacity="0.3"/>
+                        <circle cx="250" cy="150" r="20" fill="#ffffff"/>
+                        <circle cx="245" cy="145" r="5" fill="#7e9d84" opacity="0.7"/>
+                        
+                        <circle cx="360" cy="150" r="25" fill="#7e9d84" opacity="0.3"/>
+                        <circle cx="360" cy="150" r="20" fill="#ffffff"/>
+                        <circle cx="355" cy="145" r="5" fill="#7e9d84" opacity="0.7"/>
+                        
+                        <rect x="80" y="240" width="340" height="180" rx="8" fill="#f9f8f6" stroke="#e8dfd6" stroke-width="1"/>
+                        <rect x="95" y="255" width="310" height="30" rx="4" fill="#7e9d84" opacity="0.1"/>
+                        <rect x="95" y="300" width="310" height="30" rx="4" fill="#7e9d84" opacity="0.1"/>
+                        <rect x="95" y="345" width="310" height="30" rx="4" fill="#7e9d84" opacity="0.1"/>
+                        <rect x="95" y="390" width="100" height="20" rx="3" fill="#7e9d84" opacity="0.2"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-label">WHAT WE OFFER</div>
+        <h2 class="section-headline">CARE FOR EVERY STAGE<br>OF YOUR SMILE.</h2>
+        
+        <div class="services-grid">
+            <article class="service-card" tabindex="0">
+                <div class="service-icon">
+                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="28" fill="none" stroke="#7e9d84" stroke-width="2" opacity="0.3"/>
+                        <path d="M 20 30 Q 30 20 40 30" fill="none" stroke="#7e9d84" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="25" cy="35" r="2" fill="#7e9d84"/>
+                        <circle cx="35" cy="35" r="2" fill="#7e9d84"/>
+                        <path d="M 25 40 Q 30 43 35 40" fill="none" stroke="#7e9d84" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>PREVENTIVE CARE</h3>
+                <p>Routine exams, cleanings and personalized guidance designed to keep your smile healthy.</p>
+            </article>
+
+            <article class="service-card" tabindex="0">
+                <div class="service-icon">
+                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="28" fill="none" stroke="#7e9d84" stroke-width="2" opacity="0.3"/>
+                        <path d="M 22 28 L 26 24 L 30 28 L 34 20 L 38 28" fill="none" stroke="#7e9d84" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="30" cy="42" r="4" fill="#7e9d84" opacity="0.5"/>
+                    </svg>
+                </div>
+                <h3>COSMETIC DENTISTRY</h3>
+                <p>Thoughtful treatments designed to enhance the appearance of your smile.</p>
+            </article>
+
+            <article class="service-card" tabindex="0">
+                <div class="service-icon">
+                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="28" fill="none" stroke="#7e9d84" stroke-width="2" opacity="0.3"/>
+                        <rect x="20" y="22" width="20" height="24" rx="2" fill="none" stroke="#7e9d84" stroke-width="2"/>
+                        <path d="M 25 28 L 35 38" stroke="#7e9d84" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M 35 28 L 25 38" stroke="#7e9d84" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>RESTORATIVE DENTISTRY</h3>
+                <p>Modern solutions that restore comfort, function and confidence.</p>
+            </article>
+
+            <article class="service-card" tabindex="0">
+                <div class="service-icon">
+                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="28" fill="none" stroke="#7e9d84" stroke-width="2" opacity="0.3"/>
+                        <circle cx="30" cy="28" r="6" fill="#7e9d84" opacity="0.5"/>
+                        <path d="M 22 38 Q 30 42 38 38" fill="none" stroke="#7e9d84" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M 25 35 L 35 35" stroke="#7e9d84" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>TEETH WHITENING</h3>
+                <p>Professional whitening options for a brighter smile.</p>
+            </article>
+
+            <article class="service-card" tabindex="0">
+                <div class="service-icon">
+                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="28" fill="none" stroke="#7e9d84" stroke-width="2" opacity="0.3"/>
+                        <path d="M 20 32 Q 20 20 30 18 Q 40 20 40 32" fill="none" stroke="#7e9d84" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="30" cy="38" r="3" fill="#7e9d84" opacity="0.5"/>
+                    </svg>
+                </div>
+                <h3>INVISALIGN</h3>
+                <p>Clear aligner treatment for a more confident, comfortable smile.</p>
+            </article>
+
+            <article class="service-card" tabindex="0">
+                <div class="service-icon">
+                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="28" fill="none" stroke="#7e9d84" stroke-width="2" opacity="0.3"/>
+                        <path d="M 30 20 L 30 40" stroke="#7e9d84" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M 20 30 L 40 30" stroke="#7e9d84" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="30" cy="48" r="2.5" fill="#7e9d84" opacity="0.6"/>
+                    </svg>
+                </div>
+                <h3>EMERGENCY DENTAL CARE</h3>
+                <p>Prompt guidance when unexpected dental problems arise.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Why Lumen Section -->
+    <section class="why-lumen" id="why-lumen">
+        <div class="section-label">OUR PHILOSOPHY</div>
+        <h2 class="section-headline">BUILT AROUND<br>THE PATIENT.</h2>
+        
+        <div class="principles">
+            <div class="principle">
+                <div class="principle-number">01</div>
+                <h3>LISTEN FIRST</h3>
+                <p>We take the time to understand your concerns, goals and dental history so we can provide care tailored to you.</p>
+            </div>
+            
+            <div class="principle">
+                <div class="principle-number">02</div>
+                <h3>EXPLAIN CLEARLY</h3>
+                <p>No confusing jargon. No pressure. We discuss your options transparently and answer every question you have.</p>
+            </div>
+            
+            <div class="principle">
+                <div class="principle-number">03</div>
+                <h3>USE TECHNOLOGY THOUGHTFULLY</h3>
+                <p>Modern tools where they genuinely improve the experience, not for the sake of it. Technology serves your care.</p>
+            </div>
+            
+            <div class="principle">
+                <div class="principle-number">04</div>
+                <h3>DESIGN FOR COMFORT</h3>
+                <p>From the waiting room to the treatment chair, every detail is considered to make you feel at ease.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology" id="technology">
+        <div class="section-label">OUR TOOLS</div>
+        <h2 class="section-headline">MODERN TECHNOLOGY.<br>HUMAN CARE.</h2>
+        
+        <div class="tech-container">
+            <div class="tech-content">
+                <div class="tech-feature">
+                    <h3>Digital Imaging</h3>
+                    <p>Advanced imaging technology gives us a comprehensive view of your dental health with minimal radiation exposure, allowing for precise diagnosis and treatment planning.</p>
+                </div>
+                
+                <div class="tech-feature">
+                    <h3>Modern Treatment Technology</h3>
+                    <p>We invest in contemporary equipment and techniques that allow us to provide efficient, effective care that prioritizes your comfort and outcomes.</p>
+                </div>
+                
+                <div class="tech-feature">
+                    <h3>Comfort-Focused Environment</h3>
+                    <p>Beyond equipment, our treatment rooms are designed with natural light, soothing aesthetics and ergonomic comfort to make your visit as pleasant as possible.</p>
+                </div>
+                
+                <div class="tech-feature">
+                    <h3>Streamlined Patient Experience</h3>
+                    <p>From online scheduling to digital records, we've streamlined every touchpoint to make your interaction with our practice smooth and effortless.</p>
+                </div>
+            </div>
+            
+            <div class="tech-image">
+                <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="techGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#f5f1ed;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#ede5ff;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="500" height="500" fill="url(#techGradient)"/>
+                    <g opacity="0.8">
+                        <rect x="75" y="100" width="350" height="300" rx="16" fill="#ffffff" stroke="#d4ccc4" stroke-width="2"/>
+                        <rect x="85" y="110" width="330" height="40" rx="8" fill="#7e9d84" opacity="0.15"/>
+                        
+                        <circle cx="200" cy="200" r="45" fill="none" stroke="#7e9d84" stroke-width="2" opacity="0.4"/>
+                        <circle cx="200" cy="200" r="35" fill="#7e9d84" opacity="0.1"/>
+                        <circle cx="200" cy="200" r="8" fill="#7e9d84"/>
+                        
+                        <g opacity="0.5">
+                            <circle cx="200" cy="200" r="60" fill="none" stroke="#7e9d84" stroke-width="1.5" stroke-dasharray="3,3"/>
+                        </g>
+                        
+                        <rect x="310" y="160" width="60" height="80" rx="4" fill="#f5f1ed" stroke="#d4ccc4" stroke-width="1"/>
+                        <rect x="315" y="170" width="50" height="12" rx="2" fill="#7e9d84" opacity="0.2"/>
+                        <rect x="315" y="190" width="50" height="12" rx="2" fill="#7e9d84" opacity="0.2"/>
+                        <rect x="315" y="210" width="50" height="12" rx="2" fill="#7e9d84" opacity="0.2"/>
+                        
+                        <rect x="85" y="380" width="330" height="8" rx="4" fill="#7e9d84" opacity="0.2"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="section-label">MEET THE TEAM</div>
+        <h2 class="section-headline">EXPERIENCED DENTAL<br>PROFESSIONALS.</h2>
+        <p class="team-disclaimer"><strong>Demonstration Team — Fictional Portfolio Content</strong></p>
+        
+        <div class="team-grid">
+            <article class="team-member">
+                <div class="team-photo">
+                    <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="portrait1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#dbc9b3;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#c9b299;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="150" cy="150" r="140" fill="url(#portrait1)"/>
+                        <circle cx="150" cy="100" r="60" fill="#d4b8a1"/>
+                        <ellipse cx="150" cy="180" rx="75" ry="85" fill="#c9b299"/>
+                        <circle cx="125" cy="85" r="8" fill="#8b6f47"/>
+                        <circle cx="175" cy="85" r="8" fill="#8b6f47"/>
+                        <path d="M 140 130 L 160 130" stroke="#8b6f47" stroke-width="2"/>
+                        <path d="M 130 150 Q 150 165 170 150" fill="#a08070" opacity="0.6"/>
+                    </svg>
+                </div>
+                <h3>DR. MAYA BENNETT</h3>
+                <p class="team-specialty">General & Cosmetic Dentistry</p>
+                <p class="team-bio">Dedicated to creating beautiful, healthy smiles with a patient-centered approach.</p>
+            </article>
+
+            <article class="team-member">
+                <div class="team-photo">
+                    <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="portrait2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#d4c3b0;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#c9b89f;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="150" cy="150" r="140" fill="url(#portrait2)"/>
+                        <circle cx="150" cy="100" r="60" fill="#d9c8b5"/>
+                        <ellipse cx="150" cy="180" rx="75" ry="85" fill="#c9b89f"/>
+                        <circle cx="125" cy="85" r="8" fill="#1a1a1a"/>
+                        <circle cx="175" cy="85" r="8" fill="#1a1a1a"/>
+                        <path d="M 140 130 L 160 130" stroke="#1a1a1a" stroke-width="2"/>
+                        <path d="M 130 150 Q 150 165 170 150" fill="#b8a895" opacity="0.6"/>
+                    </svg>
+                </div>
+                <h3>DR. ETHAN PARK</h3>
+                <p class="team-specialty">Restorative Dentistry</p>
+                <p class="team-bio">Specialized in restoring function and confidence through advanced restorative techniques.</p>
+            </article>
+
+            <article class="team-member">
+                <div class="team-photo">
+                    <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="portrait3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#d0bfae;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#c5b4a3;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="150" cy="150" r="140" fill="url(#portrait3)"/>
+                        <circle cx="150" cy="100" r="60" fill="#d5c4b3"/>
+                        <ellipse cx="150" cy="180" rx="75" ry="85" fill="#c5b4a3"/>
+                        <circle cx="125" cy="85" r="8" fill="#6b4423"/>
+                        <circle cx="175" cy="85" r="8" fill="#6b4423"/>
+                        <path d="M 140 130 L 160 130" stroke="#6b4423" stroke-width="2"/>
+                        <path d="M 130 150 Q 150 165 170 150" fill="#ad9883" opacity="0.6"/>
+                    </svg>
+                </div>
+                <h3>DR. SOFIA REED</h3>
+                <p class="team-specialty">Family Dentistry</p>
+                <p class="team-bio">Creates a welcoming environment where patients of all ages feel heard and cared for.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Patient Experience Section -->
+    <section class="patient-experience">
+        <div class="section-label">YOUR JOURNEY</div>
+        <h2 class="section-headline">YOUR VISIT,<br>SIMPLIFIED.</h2>
+        
+        <div class="experience-steps">
+            <div class="experience-step">
+                <div class="step-number">01</div>
+                <h3>BOOK</h3>
+                <p>Choose a convenient appointment time through our simple online scheduling system.</p>
+            </div>
+            
+            <div class="step-arrow">
+                <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M 10 20 L 30 20" stroke="#7e9d84" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M 25 15 L 30 20 L 25 25" stroke="#7e9d84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            
+            <div class="experience-step">
+                <div class="step-number">02</div>
+                <h3>MEET</h3>
+                <p>Discuss your goals, concerns and dental history in a comfortable, welcoming consultation.</p>
+            </div>
+            
+            <div class="step-arrow">
+                <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M 10 20 L 30 20" stroke="#7e9d84" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M 25 15 L 30 20 L 25 25" stroke="#7e9d84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            
+            <div class="experience-step">
+                <div class="step-number">03</div>
+                <h3>PLAN</h3>
+                <p>Receive clear treatment recommendations explained thoroughly—no surprises.</p>
+            </div>
+            
+            <div class="step-arrow">
+                <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M 10 20 L 30 20" stroke="#7e9d84" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M 25 15 L 30 20 L 25 25" stroke="#7e9d84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            
+            <div class="experience-step">
+                <div class="step-number">04</div>
+                <h3>MOVE FORWARD</h3>
+                <p>Choose the next step that feels right for you. We're here to support your goals.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cosmetic Results - Before/After Slider -->
+    <section class="before-after" id="before-after">
+        <div class="section-label">TRANSFORMATION</div>
+        <h2 class="section-headline">SEE THE LUMEN<br>DIFFERENCE.</h2>
+        <p class="section-subtitle">Cosmetic dentistry with stunning natural-looking results</p>
+        
+        <div class="before-after-container">
+            <div class="before-after-slider">
+                <div class="before-after-image before">
+                    <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="beforeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ffd7a0;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#ffb366;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="500" height="400" fill="url(#beforeGrad)"/>
+                        <circle cx="250" cy="120" r="60" fill="#d4a574" opacity="0.9"/>
+                        <path d="M 200 200 Q 250 280 300 200" fill="#c99060" opacity="0.8"/>
+                        <circle cx="220" cy="160" r="12" fill="#8b6914" opacity="0.7"/>
+                        <circle cx="280" cy="160" r="12" fill="#8b6914" opacity="0.7"/>
+                        <text x="250" y="360" font-size="20" text-anchor="middle" fill="#333" font-weight="bold">BEFORE</text>
+                    </svg>
+                </div>
+                <div class="before-after-divider" id="before-after-divider"></div>
+                <div class="before-after-image after">
+                    <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="afterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#e8dfd6;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#f5f1ed;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="500" height="400" fill="url(#afterGrad)"/>
+                        <circle cx="250" cy="120" r="60" fill="#d9c8b5" opacity="0.95"/>
+                        <path d="M 200 200 Q 250 260 300 200" fill="#ffffff" opacity="0.9"/>
+                        <circle cx="220" cy="160" r="12" fill="#4a4a4a" opacity="0.8"/>
+                        <circle cx="280" cy="160" r="12" fill="#4a4a4a" opacity="0.8"/>
+                        <g opacity="0.6">
+                            <circle cx="235" cy="195" r="4" fill="#7e9d84"/>
+                            <circle cx="265" cy="195" r="4" fill="#7e9d84"/>
+                        </g>
+                        <text x="250" y="360" font-size="20" text-anchor="middle" fill="#333" font-weight="bold">AFTER</text>
+                    </svg>
+                </div>
+            </div>
+            <p class="before-after-hint">👆 Drag or swipe to compare</p>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-number" data-target="5000">0</div>
+                <div class="stat-plus">+</div>
+                <div class="stat-label">Patients Treated</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="98">0</div>
+                <div class="stat-plus">%</div>
+                <div class="stat-label">Satisfaction Rate</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="15">0</div>
+                <div class="stat-plus">+</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="50">0</div>
+                <div class="stat-plus">+</div>
+                <div class="stat-label">Awards & Recognition</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section - Enhanced Carousel -->
+    <section class="testimonials">
+        <div class="section-label">PATIENT VOICES</div>
+        <h2 class="section-headline">WHAT PATIENTS SAY.</h2>
+        <p class="testimonials-disclaimer"><strong>Demo Patient Impressions — Fictional Demonstration Content</strong></p>
+        
+        <div class="testimonials-carousel">
+            <div class="carousel-container">
+                <article class="testimonial carousel-item active">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-quote">"Everything felt calm, clear and incredibly well thought out. From the moment I arrived, I felt like my comfort was genuinely important to the team."</p>
+                    <p class="testimonial-author">— DEMO PATIENT</p>
+                </article>
+                
+                <article class="testimonial carousel-item">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-quote">"I loved how clearly everything was explained before discussing treatment. I never felt rushed or pressured into anything."</p>
+                    <p class="testimonial-author">— DEMO PATIENT</p>
+                </article>
+                
+                <article class="testimonial carousel-item">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-quote">"The experience felt modern without losing the personal side of healthcare. This is how dental offices should be."</p>
+                    <p class="testimonial-author">— DEMO PATIENT</p>
+                </article>
+            </div>
+            
+            <div class="carousel-dots">
+                <button class="dot active" data-index="0" aria-label="Go to testimonial 1"></button>
+                <button class="dot" data-index="1" aria-label="Go to testimonial 2"></button>
+                <button class="dot" data-index="2" aria-label="Go to testimonial 3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Availability Preview -->
+    <section class="appointment-preview">
+        <div class="section-label">CONVENIENT SCHEDULING</div>
+        <h2 class="section-headline">BOOK YOUR APPOINTMENT TODAY.</h2>
+        
+        <div class="availability-container">
+            <div class="availability-card">
+                <h3>🗓️ Next Available</h3>
+                <p class="available-date">Tomorrow</p>
+                <p class="available-time">9:00 AM - 5:00 PM</p>
+            </div>
+            <div class="availability-card">
+                <h3>⏰ Same Day Available</h3>
+                <p class="available-date">Multiple Slots</p>
+                <p class="available-time">Ask About Openings</p>
+            </div>
+            <div class="availability-card">
+                <h3>📱 Easy Online Booking</h3>
+                <p class="available-date">24/7 Access</p>
+                <p class="available-time">Instant Confirmation</p>
+            </div>
+        </div>
+        
+        <button class="btn btn-primary btn-large" id="appointment-trigger">REQUEST AN APPOINTMENT</button>
+    </section>
+
+    <!-- Appointment Modal -->
+    <div id="appointment-modal" class="modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close" aria-label="Close appointment form">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M 18 6 L 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M 6 6 L 18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </button>
+            
+            <h2 id="modal-title" class="modal-title">REQUEST AN APPOINTMENT</h2>
+            
+            <form id="appointment-form" class="appointment-form" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="first-name">First Name</label>
+                        <input type="text" id="first-name" name="firstName" required>
+                        <span class="error-message" id="first-name-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">Last Name</label>
+                        <input type="text" id="last-name" name="lastName" required>
+                        <span class="error-message" id="last-name-error"></span>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" placeholder="(000) 000-0000" required>
+                        <span class="error-message" id="phone-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="preferred-date">Preferred Date</label>
+                        <input type="date" id="preferred-date" name="preferredDate">
+                        <span class="error-message" id="preferred-date-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="preferred-time">Preferred Time</label>
+                        <select id="preferred-time" name="preferredTime">
+                            <option value="">Select a time</option>
+                            <option value="08:00">8:00 AM</option>
+                            <option value="09:00">9:00 AM</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                            <option value="13:00">1:00 PM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="15:00">3:00 PM</option>
+                            <option value="16:00">4:00 PM</option>
+                        </select>
+                        <span class="error-message" id="preferred-time-error"></span>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="reason">Reason for Visit</label>
+                    <select id="reason" name="reason">
+                        <option value="">Select a reason</option>
+                        <option value="checkup">Routine Checkup</option>
+                        <option value="cleaning">Professional Cleaning</option>
+                        <option value="cosmetic">Cosmetic Consultation</option>
+                        <option value="whitening">Teeth Whitening</option>
+                        <option value="invisalign">Invisalign Consultation</option>
+                        <option value="emergency">Dental Emergency</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message (Optional)</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell us more about your dental goals or concerns..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%;">SUBMIT REQUEST</button>
+            </form>
+            
+            <div id="form-success" class="form-success" style="display: none;">
+                <h3>Thank you for reaching out.</h3>
+                <p><strong>This is a demonstration appointment form.</strong></p>
+                <p>A real dental practice would connect this form to its scheduling system and patient management software.</p>
+                <p>In a production environment, your information would be securely stored and our team would contact you to confirm your appointment.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="section-label">QUESTIONS</div>
+        <h2 class="section-headline">FREQUENTLY ASKED<br>QUESTIONS.</h2>
+        
+        <div class="faq-container">
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>Do you accept new patients?</span>
+                    <svg class="faq-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M 6 9 L 12 15 L 18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </summary>
+                <div class="faq-answer">
+                    <p>Yes, we warmly welcome new patients. We believe every smile deserves excellent care, and we're excited to meet you. You can request an appointment through our online form or by calling our office.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>What services do you offer?</span>
+                    <svg class="faq-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M 6 9 L 12 15 L 18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </summary>
+                <div class="faq-answer">
+                    <p>We provide comprehensive dental care including preventive care, cosmetic dentistry, restorative dentistry, professional teeth whitening, Invisalign clear aligners, and emergency dental services. Each service is designed with your comfort and goals in mind.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>How do I schedule an appointment?</span>
+                    <svg class="faq-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M 6 9 L 12 15 L 18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </summary>
+                <div class="faq-answer">
+                    <p>You can request an appointment by filling out our online form, calling our office at (000) 000-0000, or clicking "Book an Appointment" anywhere on our site. We typically confirm appointments within one business day.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>Do you offer cosmetic dentistry?</span>
+                    <svg class="faq-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M 6 9 L 12 15 L 18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </summary>
+                <div class="faq-answer">
+                    <p>Absolutely. We offer a range of cosmetic dental treatments designed to enhance your smile's appearance while maintaining natural-looking results. We can discuss which options are right for your goals during a consultation.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>Do you offer Invisalign?</span>
+                    <svg class="faq-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M 6 9 L 12 15 L 18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </summary>
+                <div class="faq-answer">
+                    <p>Yes, we provide Invisalign clear aligner treatment. This is an excellent option if you're looking for a discreet, comfortable way to straighten your teeth. Schedule a consultation to learn if Invisalign is right for you.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>What should I do in a dental emergency?</span>
+                    <svg class="faq-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M 6 9 L 12 15 L 18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </summary>
+                <div class="faq-answer">
+                    <p><strong>Demonstration content:</strong> In a real practice, this would detail actual emergency protocols, contact information for after-hours emergencies, and recommended immediate care steps. For this demonstration, contact us during business hours or visit an emergency room if necessary.</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                    <span>Do you accept dental insurance?</span>
+                    <svg class="faq-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M 6 9 L 12 15 L 18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </summary>
+                <div class="faq-answer">
+                    <p><strong>Demonstration content:</strong> A real practice would list specific insurance carriers and payment plans accepted. We work with most major dental insurance providers and offer flexible payment options. Call us to discuss your specific insurance coverage.</p>
+                </div>
+            </details>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-label">GET IN TOUCH</div>
+        <h2 class="section-headline">CONTACT LUMEN DENTAL.</h2>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>Location</h3>
+                    <p>Austin, Texas</p>
+                    <p class="demo-label">DEMO LOCATION</p>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>Phone</h3>
+                    <a href="tel:+10000000000">+1 (000) 000-0000</a>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>Email</h3>
+                    <a href="mailto:hello@lumendental.example">hello@lumendental.example</a>
+                </div>
+                
+                <div class="contact-item">
+                    <h3>Hours</h3>
+                    <p><strong>Monday–Friday</strong><br>8:00 AM – 5:00 PM</p>
+                    <p><strong>Saturday</strong><br>By Appointment</p>
+                    <p><strong>Sunday</strong><br>Closed</p>
+                </div>
+                
+                <div class="contact-actions">
+                    <button class="btn btn-secondary" onclick="window.location.href='tel:+10000000000'">CALL THE OFFICE</button>
+                    <button class="btn btn-secondary">GET DIRECTIONS</button>
+                    <button class="btn btn-primary" id="contact-cta">BOOK AN APPOINTMENT</button>
+                </div>
+            </div>
+            
+            <div class="contact-map">
+                <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="mapGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#f5f1ed;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#ede8e0;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <rect width="500" height="500" fill="url(#mapGradient)"/>
+                    <g opacity="0.3">
+                        <line x1="0" y1="100" x2="500" y2="100" stroke="#d4ccc4" stroke-width="1"/>
+                        <line x1="0" y1="200" x2="500" y2="200" stroke="#d4ccc4" stroke-width="1"/>
+                        <line x1="0" y1="300" x2="500" y2="300" stroke="#d4ccc4" stroke-width="1"/>
+                        <line x1="0" y1="400" x2="500" y2="400" stroke="#d4ccc4" stroke-width="1"/>
+                        <line x1="100" y1="0" x2="100" y2="500" stroke="#d4ccc4" stroke-width="1"/>
+                        <line x1="200" y1="0" x2="200" y2="500" stroke="#d4ccc4" stroke-width="1"/>
+                        <line x1="300" y1="0" x2="300" y2="500" stroke="#d4ccc4" stroke-width="1"/>
+                        <line x1="400" y1="0" x2="400" y2="500" stroke="#d4ccc4" stroke-width="1"/>
+                    </g>
+                    <circle cx="250" cy="250" r="60" fill="#7e9d84" opacity="0.3"/>
+                    <circle cx="250" cy="250" r="45" fill="#7e9d84" opacity="0.5"/>
+                    <circle cx="250" cy="250" r="8" fill="#7e9d84"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta">
+        <h2>YOUR SMILE.<br>YOUR COMFORT.<br>YOUR CARE.</h2>
+        <p>Modern dentistry starts with a conversation.</p>
+        <button class="btn btn-primary btn-large" id="final-cta">BOOK AN APPOINTMENT</button>
+    </section>
+
+    <!-- Mobile CTA Bar -->
+    <div class="mobile-cta-bar">
+        <button class="mobile-cta-btn" onclick="window.location.href='tel:+10000000000'">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 3 5 L 8 12 L 3 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="15" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M 13 10 Q 15 12 17 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+            CALL
+        </button>
+        <button class="mobile-cta-btn" id="mobile-book-cta">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="4" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+                <path d="M 3 10 L 21 10" stroke="currentColor" stroke-width="2"/>
+                <circle cx="12" cy="16" r="1.5" fill="currentColor"/>
+            </svg>
+            BOOK
+        </button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-branding">
+                    <h3 class="footer-logo">LUMEN<br>DENTAL</h3>
+                    <p class="footer-tagline">"Modern dentistry. A better experience."</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>EXPLORE</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#technology">Technology</a></li>
+                        <li><a href="#team">Team</a></li>
+                        <li><a href="#faq">FAQs</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>FOLLOW</h4>
+                    <ul>
+                        <li><a href="#" aria-label="Instagram">Instagram</a></li>
+                        <li><a href="#" aria-label="Facebook">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-credit">Fictional dental practice concept created by KnitWeb.</p>
+                <p class="footer-company"><strong>KNITWEB — A KNITECH BRAND</strong></p>
+                <p class="footer-copyright">© 2026 KnitWeb / KNITECH. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
